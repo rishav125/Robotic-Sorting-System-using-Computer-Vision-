@@ -1,2 +1,2 @@
 # Robotic-Sorting-System-using-Computer-Vision-
-Engineered a robotic conveyor based system using cam based on shape of object
+Engineered a robotic conveyor based system using Cam based on shape of object
